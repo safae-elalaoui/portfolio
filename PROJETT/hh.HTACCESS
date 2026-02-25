@@ -1,0 +1,81 @@
+# MoroccoRent - Configuration Apache
+
+# Activer la réécriture d'URL
+RewriteEngine On
+
+# Redirection www vers non-www (ou inversement selon votre choix)
+# Option 1: Rediriger vers non-www
+RewriteCond %{HTTP_HOST} ^www\.moroccorent\.ma [NC]
+RewriteRule ^(.*)$ https://moroccorent.ma/$1 [L,R=301]
+
+# Option 2: Rediriger vers www (décommenter si préféré)
+# RewriteCond %{HTTP_HOST} ^moroccorent\.ma [NC]
+# RewriteRule ^(.*)$ https://www.moroccorent.ma/$1 [L,R=301]
+
+# Forcer HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [L,R=301]
+
+# Compression GZIP
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/xml application/xhtml+xml application/rss+xml
+</IfModule>
+
+# Cache des fichiers statiques
+<IfModule mod_expires.c>
+    ExpiresActive On
+    
+    # Images
+    ExpiresByType image/jpg "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+    ExpiresByType image/x-icon "access plus 1 year"
+    
+    # CSS, JavaScript
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType text/javascript "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    
+    # Autres
+    ExpiresByType application/pdf "access plus 1 month"
+    ExpiresByType application/x-font-ttf "access plus 1 year"
+    ExpiresByType application/x-font-woff "access plus 1 year"
+    ExpiresByType application/x-font-woff2 "access plus 1 year"
+</IfModule>
+
+# Protection contre les attaques
+<IfModule mod_headers.c>
+    # XSS Protection
+    Header set X-XSS-Protection "1; mode=block"
+    
+    # Clickjacking Protection
+    Header set X-Frame-Options "SAMEORIGIN"
+    
+    # MIME Type Protection
+    Header set X-Content-Type-Options "nosniff"
+    
+    # Referrer Policy
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+    
+    # Permissions Policy
+    Header set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+</IfModule>
+
+# Pages d'erreur personnalisées
+ErrorDocument 404 /404.html
+ErrorDocument 500 /500.html
+
+# Bloquer l'accès aux fichiers sensibles
+<FilesMatch "\.(htaccess|htpasswd|ini|log|sh|sql)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Protection des dossiers
+Options -Indexes
+
+# Redirections pour les anciennes URLs (exemples)
+# Redirect 301 /old-page.html https://www.moroccorent.ma/new-page.html

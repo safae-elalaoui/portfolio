@@ -1,0 +1,35 @@
+# MoroccoRent - Robots.txt File
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /cgi-bin/
+Disallow: /*.pdf$
+Disallow: /*.docx$
+Disallow: /*.xlsx$
+
+# Sitemaps
+Sitemap: https://www.moroccorent.ma/sitemap.xml
+Sitemap: https://www.moroccorent.ma/sitemap-index.xml
+
+# Crawl Delay (optional, adjust based on server capacity)
+Crawl-delay: 2
+
+# Specific bots
+User-agent: Googlebot
+Allow: /
+Disallow: /admin/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /admin/
+
+User-agent: Yandex
+Allow: /
+Disallow: /admin/
+
+# Block AI crawlers (optional)
+User-agent: ChatGPT-User
+Disallow: /
+User-agent: GPTBot
+Disallow: /

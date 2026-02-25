@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMMMODIRECT - Trouvez Votre Logement Parfait au Maroc</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <meta name="keywords" content="location Maroc, appartement Maroc, maison à louer Maroc, immobilier Maroc, location appartement, location maison, annonces immobilières Maroc, biens immobiliers, location vacances Maroc, location courte durée, location longue durée, logement étudiant Maroc, location villa Maroc, appartement meublé, location appartement meublé, appartement Casablanca, appartement Rabat, appartement Marrakech, location appartement pas cher, recherche appartement, agence immobilière Maroc, propriétaire direct, sans intermédiaire, location sécurisée, appartement moderne, appartement centre ville, appartement vue mer, location appartement luxe, investissement immobilier Maroc, location saisonnière Maroc">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <video src=""></video>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">IMMO<span>Direct</span></a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="listings.html">Annonces</a>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+                <a href="contact.html" class="btn btn-primary ms-lg-3 mt-3 mt-lg-0">Publier une Annonce</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1>Trouvez Votre Logement Parfait au Maroc</h1>
+                    <p class="lead">Découvrez les meilleures maisons, appartements et chambres à louer à travers le Maroc. Des biens vérifiés, des propriétaires de confiance.</p>
+                    <a href="listings.html" class="btn btn-success btn-lg">
+                        Voir les Annonces <i class="fas fa-arrow-right ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="search-box">
+            <h3 class="mb-4">Trouvez Votre Bien Idéal</h3>
+            <div class="row g-3">
+                <div class="col-md-3">
+                    <div class="filter-group">
+                        <label>Ville</label>
+                        <select class="form-select">
+                            <option selected>Toutes les Villes</option>
+                            <option>Casablanca</option>
+                            <option>Marrakech</option>
+                            <option>Rabat</option>
+                            <option>Fès</option>
+                            <option>Tanger</option>
+                            <option>Agadir</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="filter-group">
+                        <label>Type de Bien</label>
+                        <select class="form-select">
+                            <option selected>Tous les Types</option>
+                            <option>Maison</option>
+                            <option>Appartement</option>
+                            <option>Chambre</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="filter-group">
+                        <label>Budget Mensuel</label>
+                        <select class="form-select">
+                            <option selected>Tous les Budgets</option>
+                            <option>Moins de 3 000 DH</option>
+                            <option>3 000 - 6 000 DH</option>
+                            <option>6 000 - 10 000 DH</option>
+                            <option>Plus de 10 000 DH</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="filter-group">
+                        <label>Meublé</label>
+                        <select class="form-select">
+                            <option selected>Indifférent</option>
+                            <option>Meublé</option>
+                            <option>Non meublé</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="col-12 text-center mt-2">
+                    <a href="listings.html" class="btn btn-primary px-5">
+                        <i class="fas fa-search me-2"></i> Rechercher
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title">Biens en Vedette</h2>
+            
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 class="card-img-top" alt="Villa Moderne à Marrakech">
+                            <div class="price-tag">12 000 DH/mois</div>
+                        </div>
+                        <div class="card-body">
+                            <span class="property-type house">maison</span>
+                            <h5 class="card-title">Villa Moderne à Marrakech</h5>
+                            <p class="card-text text-muted">
+                                <i class="fas fa-map-marker-alt text-accent me-2"></i>Marrakech, Maroc
+                            </p>
+                            <p class="card-text">Magnifique villa 3 chambres avec jardin privé et piscine dans un quartier calme.</p>
+                            
+                            <ul class="property-features">
+                                <li><i class="fas fa-bed"></i> 3 Chambres</li>
+                                <li><i class="fas fa-bath"></i> 2 Salles de bain</li>
+                                <li><i class="fas fa-expand"></i> 180 m²</li>
+                                <li><i class="fas fa-couch"></i> Meublé</li>
+                            </ul>
+                            
+                            <button class="btn btn-outline-primary w-100" onclick="showPropertyDetail(1)">
+                                Voir les Détails
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 class="card-img-top" alt="Appartement de Luxe à Casablanca">
+                            <div class="price-tag">8 500 DH/mois</div>
+                        </div>
+                        <div class="card-body">
+                            <span class="property-type apartment">Appartement</span>
+                            <h5 class="card-title">Appartement de Luxe à Casablanca</h5>
+                            <p class="card-text text-muted">
+                                <i class="fas fa-map-marker-alt text-accent me-2"></i>Casablanca, Maroc
+                            </p>
+                            <p class="card-text">Appartement moderne 2 chambres avec vue mer, situé au cœur de Casablanca.</p>
+                            
+                            <ul class="property-features">
+                                <li><i class="fas fa-bed"></i> 2 Chambres</li>
+                                <li><i class="fas fa-bath"></i> 2 Salles de bain</li>
+                                <li><i class="fas fa-expand"></i> 120 m²</li>
+                                <li><i class="fas fa-swimming-pool"></i> Piscine</li>
+                            </ul>
+                            
+                            <button class="btn btn-outline-primary w-100" onclick="showPropertyDetail(2)">
+                                Voir les Détails
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 class="card-img-top" alt="Chambre Cozy à Rabat">
+                            <div class="price-tag">3 500 DH/mois</div>
+                        </div>
+                        <div class="card-body">
+                            <span class="property-type room">Chambre</span>
+                            <h5 class="card-title">Chambre Cozy au Centre de Rabat</h5>
+                            <p class="card-text text-muted">
+                                <i class="fas fa-map-marker-alt text-accent me-2"></i>Rabat, Maroc
+                            </p>
+                            <p class="card-text">Chambre privée meublée dans un appartement partagé, parfaite pour étudiants.</p>
+                            
+                            <ul class="property-features">
+                                <li><i class="fas fa-bed"></i> 1 Chambre</li>
+                                <li><i class="fas fa-bath"></i> Salle de bain partagée</li>
+                                <li><i class="fas fa-wifi"></i> WiFi inclus</li>
+                                <li><i class="fas fa-utensils"></i> Cuisine partagée</li>
+                            </ul>
+                            
+                            <button class="btn btn-outline-primary w-100" onclick="showPropertyDetail(3)">
+                                Voir les Détails
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="listings.html" class="btn btn-primary btn-lg">
+                    Voir Toutes les Annonces <i class="fas fa-arrow-right ms-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h3 class="navbar-brand text-white mb-3">immo<span>direct</span></h3>
+                    <p class="text-light">Votre plateforme de confiance pour trouver et louer des biens immobiliers au Maroc. Des logements de qualité, des propriétaires vérifiés.</p>
+                    <div class="mt-4">
+                        <a href="#" class="text-light me-3"><i class="fab fa-facebook-f fa-lg"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-light"><i class="fab fa-linkedin-in fa-lg"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+                    <div class="footer-links">
+                        <h5>Liens Rapides</h5>
+                        <ul>
+                            <li><a href="index.html">Accueil</a></li>
+                            <li><a href="listings.html">Annonces</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-4 mb-4 mb-md-0">
+                    <div class="footer-links">
+                        <h5>Types de Biens</h5>
+                        <ul>
+                            <li><a href="listings.html">Maisons</a></li>
+                            <li><a href="listings.html">Appartements</a></li>
+                            <li><a href="listings.html">Chambres</a></li>
+                            <li><a href="contact.html">Publier une annonce</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-4">
+                    <div class="footer-links">
+                        <h5>Contact</h5>
+                        <ul class="text-light">
+                            <li class="mb-2">
+                                <i class="fas fa-map-marker-alt text-accent me-2"></i> 
+                                mohammedia
+                            </li>
+                            <li class="mb-2">
+                                <i class="fas fa-phone text-accent me-2"></i> 
+                                +212 638677255
+                            </li>
+                            <li class="mb-2">
+                                <i class="fas fa-envelope text-accent me-2"></i> 
+                                safae10maroc25@gmail.com
+                            </li>
+                            <li>
+
+                                
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 immodirect. Tous droits réservés. | Conçu pour le marché locatif marocain</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
